@@ -1,0 +1,52 @@
+﻿<Window x:Class="HttpMonitorApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:HttpMonitorApp"
+        xmlns:lvc="clr-namespace:LiveChartsCore.SkiaSharpView.WPF;assembly=LiveChartsCore.SkiaSharpView.WPF"
+
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="2*"/>
+            <ColumnDefinition Width="3*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- SERVER -->
+        <StackPanel Grid.Column="0">
+            <TextBlock Text="Port"/>
+            <TextBox Text="{Binding Port}"/>
+            <Button Content="Start Server" Click="StartServer_Click"/>
+            <TextBlock Text="Filter"/>
+            <ComboBox SelectedValue="{Binding SelectedFilter}" SelectedValuePath="Content">
+                <ComboBoxItem Content="ALL"/>
+                <ComboBoxItem Content="GET"/>
+                <ComboBoxItem Content="POST"/>
+            </ComboBox>
+            <ListBox ItemsSource="{Binding FilteredLogs}" Height="150"/>
+            <TextBlock Text="Statistics"/>
+            <DataGrid ItemsSource="{Binding StatsTable}" Height="150"/>
+
+
+        </StackPanel>
+
+        <!-- CLIENT -->
+        <StackPanel Grid.Column="1">
+            <TextBlock Text="URL"/>
+            <TextBox Text="{Binding Url}"/>
+            <ComboBox x:Name="MethodBox">
+                <ComboBoxItem Content="GET"/>
+                <ComboBoxItem Content="POST"/>
+            </ComboBox>
+            <TextBlock Text="Body"/>
+            <TextBox Text="{Binding RequestBody}" Height="100"/>
+            <Button Content="Send Request" Click="SendRequest_Click"/>
+            <TextBlock Text="Response"/>
+            <TextBox Text="{Binding ResponseText}" Height="100" AcceptsReturn="True"/>
+            <TextBlock Text="Server Load (requests/min)"/>
+            <lvc:CartesianChart Series="{Binding LoadSeries}" Height="200"/>
+        </StackPanel>
+    </Grid>
+</Window>

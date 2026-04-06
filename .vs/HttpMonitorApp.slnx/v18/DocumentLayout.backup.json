@@ -1,0 +1,172 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Game\\source\\repos\\HttpMonitorApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{73796B04-FF56-47E1-98B0-02E996BF835E}|HttpMonitorApp\\HttpMonitorApp.csproj|c:\\users\\game\\source\\repos\\httpmonitorapp\\httpmonitorapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73796B04-FF56-47E1-98B0-02E996BF835E}|HttpMonitorApp\\HttpMonitorApp.csproj|solutionrelative:httpmonitorapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73796B04-FF56-47E1-98B0-02E996BF835E}|HttpMonitorApp\\HttpMonitorApp.csproj|c:\\users\\game\\source\\repos\\httpmonitorapp\\httpmonitorapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{73796B04-FF56-47E1-98B0-02E996BF835E}|HttpMonitorApp\\HttpMonitorApp.csproj|solutionrelative:httpmonitorapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73796B04-FF56-47E1-98B0-02E996BF835E}|HttpMonitorApp\\HttpMonitorApp.csproj|c:\\users\\game\\source\\repos\\httpmonitorapp\\httpmonitorapp\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73796B04-FF56-47E1-98B0-02E996BF835E}|HttpMonitorApp\\HttpMonitorApp.csproj|solutionrelative:httpmonitorapp\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73796B04-FF56-47E1-98B0-02E996BF835E}|HttpMonitorApp\\HttpMonitorApp.csproj|c:\\users\\game\\source\\repos\\httpmonitorapp\\httpmonitorapp\\services\\loggerservice.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73796B04-FF56-47E1-98B0-02E996BF835E}|HttpMonitorApp\\HttpMonitorApp.csproj|solutionrelative:httpmonitorapp\\services\\loggerservice.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73796B04-FF56-47E1-98B0-02E996BF835E}|HttpMonitorApp\\HttpMonitorApp.csproj|c:\\users\\game\\source\\repos\\httpmonitorapp\\httpmonitorapp\\services\\httpserverservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73796B04-FF56-47E1-98B0-02E996BF835E}|HttpMonitorApp\\HttpMonitorApp.csproj|solutionrelative:httpmonitorapp\\services\\httpserverservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73796B04-FF56-47E1-98B0-02E996BF835E}|HttpMonitorApp\\HttpMonitorApp.csproj|c:\\users\\game\\source\\repos\\httpmonitorapp\\httpmonitorapp\\services\\httpclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73796B04-FF56-47E1-98B0-02E996BF835E}|HttpMonitorApp\\HttpMonitorApp.csproj|solutionrelative:httpmonitorapp\\services\\httpclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73796B04-FF56-47E1-98B0-02E996BF835E}|HttpMonitorApp\\HttpMonitorApp.csproj|c:\\users\\game\\source\\repos\\httpmonitorapp\\httpmonitorapp\\models\\serverstats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73796B04-FF56-47E1-98B0-02E996BF835E}|HttpMonitorApp\\HttpMonitorApp.csproj|solutionrelative:httpmonitorapp\\models\\serverstats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73796B04-FF56-47E1-98B0-02E996BF835E}|HttpMonitorApp\\HttpMonitorApp.csproj|c:\\users\\game\\source\\repos\\httpmonitorapp\\httpmonitorapp\\models\\logentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73796B04-FF56-47E1-98B0-02E996BF835E}|HttpMonitorApp\\HttpMonitorApp.csproj|solutionrelative:httpmonitorapp\\models\\logentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73796B04-FF56-47E1-98B0-02E996BF835E}|HttpMonitorApp\\HttpMonitorApp.csproj|c:\\users\\game\\source\\repos\\httpmonitorapp\\httpmonitorapp\\models\\messagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73796B04-FF56-47E1-98B0-02E996BF835E}|HttpMonitorApp\\HttpMonitorApp.csproj|solutionrelative:httpmonitorapp\\models\\messagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LogEntry.cs",
+              "DocumentMoniker": "C:\\Users\\Game\\source\\repos\\HttpMonitorApp\\HttpMonitorApp\\models\\LogEntry.cs",
+              "RelativeDocumentMoniker": "HttpMonitorApp\\models\\LogEntry.cs",
+              "ToolTip": "C:\\Users\\Game\\source\\repos\\HttpMonitorApp\\HttpMonitorApp\\models\\LogEntry.cs",
+              "RelativeToolTip": "HttpMonitorApp\\models\\LogEntry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T14:53:30.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Game\\source\\repos\\HttpMonitorApp\\HttpMonitorApp\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "HttpMonitorApp\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\Game\\source\\repos\\HttpMonitorApp\\HttpMonitorApp\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "HttpMonitorApp\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAiwE0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T14:44:23.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HttpClientService.cs",
+              "DocumentMoniker": "C:\\Users\\Game\\source\\repos\\HttpMonitorApp\\HttpMonitorApp\\services\\HttpClientService.cs",
+              "RelativeDocumentMoniker": "HttpMonitorApp\\services\\HttpClientService.cs",
+              "ToolTip": "C:\\Users\\Game\\source\\repos\\HttpMonitorApp\\HttpMonitorApp\\services\\HttpClientService.cs",
+              "RelativeToolTip": "HttpMonitorApp\\services\\HttpClientService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwA4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T14:44:06.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoggerService.cs.cs",
+              "DocumentMoniker": "C:\\Users\\Game\\source\\repos\\HttpMonitorApp\\HttpMonitorApp\\services\\LoggerService.cs.cs",
+              "RelativeDocumentMoniker": "HttpMonitorApp\\services\\LoggerService.cs.cs",
+              "ToolTip": "C:\\Users\\Game\\source\\repos\\HttpMonitorApp\\HttpMonitorApp\\services\\LoggerService.cs.cs",
+              "RelativeToolTip": "HttpMonitorApp\\services\\LoggerService.cs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T14:43:27.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MessageModel.cs",
+              "DocumentMoniker": "C:\\Users\\Game\\source\\repos\\HttpMonitorApp\\HttpMonitorApp\\models\\MessageModel.cs",
+              "RelativeDocumentMoniker": "HttpMonitorApp\\models\\MessageModel.cs",
+              "ToolTip": "C:\\Users\\Game\\source\\repos\\HttpMonitorApp\\HttpMonitorApp\\models\\MessageModel.cs",
+              "RelativeToolTip": "HttpMonitorApp\\models\\MessageModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T14:42:14.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Game\\source\\repos\\HttpMonitorApp\\HttpMonitorApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "HttpMonitorApp\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Game\\source\\repos\\HttpMonitorApp\\HttpMonitorApp\\MainWindow.xaml",
+              "RelativeToolTip": "HttpMonitorApp\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-06T14:39:08.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Game\\source\\repos\\HttpMonitorApp\\HttpMonitorApp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "HttpMonitorApp\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Game\\source\\repos\\HttpMonitorApp\\HttpMonitorApp\\MainWindow.xaml.cs",
+              "RelativeToolTip": "HttpMonitorApp\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T14:39:07.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HttpServerService.cs",
+              "DocumentMoniker": "C:\\Users\\Game\\source\\repos\\HttpMonitorApp\\HttpMonitorApp\\services\\HttpServerService.cs",
+              "RelativeDocumentMoniker": "HttpMonitorApp\\services\\HttpServerService.cs",
+              "ToolTip": "C:\\Users\\Game\\source\\repos\\HttpMonitorApp\\HttpMonitorApp\\services\\HttpServerService.cs",
+              "RelativeToolTip": "HttpMonitorApp\\services\\HttpServerService.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAkwJYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T15:07:26.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ServerStats.cs",
+              "DocumentMoniker": "C:\\Users\\Game\\source\\repos\\HttpMonitorApp\\HttpMonitorApp\\models\\ServerStats.cs",
+              "RelativeDocumentMoniker": "HttpMonitorApp\\models\\ServerStats.cs",
+              "ToolTip": "C:\\Users\\Game\\source\\repos\\HttpMonitorApp\\HttpMonitorApp\\models\\ServerStats.cs",
+              "RelativeToolTip": "HttpMonitorApp\\models\\ServerStats.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T14:53:55.011Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

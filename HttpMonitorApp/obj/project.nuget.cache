@@ -1,0 +1,49 @@
+{
+  "version": 2,
+  "dgSpecHash": "QcKWqRZwIm0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Game\\source\\repos\\HttpMonitorApp\\HttpMonitorApp\\HttpMonitorApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Game\\.nuget\\packages\\harfbuzzsharp\\2.8.2.3\\harfbuzzsharp.2.8.2.3.nupkg.sha512",
+    "C:\\Users\\Game\\.nuget\\packages\\harfbuzzsharp.nativeassets.macos\\2.8.2.3\\harfbuzzsharp.nativeassets.macos.2.8.2.3.nupkg.sha512",
+    "C:\\Users\\Game\\.nuget\\packages\\harfbuzzsharp.nativeassets.win32\\2.8.2.3\\harfbuzzsharp.nativeassets.win32.2.8.2.3.nupkg.sha512",
+    "C:\\Users\\Game\\.nuget\\packages\\livechartscore\\2.0.0-beta.600\\livechartscore.2.0.0-beta.600.nupkg.sha512",
+    "C:\\Users\\Game\\.nuget\\packages\\livechartscore.skiasharpview\\2.0.0-beta.600\\livechartscore.skiasharpview.2.0.0-beta.600.nupkg.sha512",
+    "C:\\Users\\Game\\.nuget\\packages\\livechartscore.skiasharpview.wpf\\2.0.0-beta.600\\livechartscore.skiasharpview.wpf.2.0.0-beta.600.nupkg.sha512",
+    "C:\\Users\\Game\\.nuget\\packages\\microsoft.netcore.platforms\\2.0.0\\microsoft.netcore.platforms.2.0.0.nupkg.sha512",
+    "C:\\Users\\Game\\.nuget\\packages\\microsoft.win32.systemevents\\4.5.0\\microsoft.win32.systemevents.4.5.0.nupkg.sha512",
+    "C:\\Users\\Game\\.nuget\\packages\\skiasharp\\2.88.3\\skiasharp.2.88.3.nupkg.sha512",
+    "C:\\Users\\Game\\.nuget\\packages\\skiasharp.harfbuzz\\2.88.3\\skiasharp.harfbuzz.2.88.3.nupkg.sha512",
+    "C:\\Users\\Game\\.nuget\\packages\\skiasharp.nativeassets.macos\\2.88.3\\skiasharp.nativeassets.macos.2.88.3.nupkg.sha512",
+    "C:\\Users\\Game\\.nuget\\packages\\skiasharp.nativeassets.win32\\2.88.3\\skiasharp.nativeassets.win32.2.88.3.nupkg.sha512",
+    "C:\\Users\\Game\\.nuget\\packages\\skiasharp.views.desktop.common\\2.88.3\\skiasharp.views.desktop.common.2.88.3.nupkg.sha512",
+    "C:\\Users\\Game\\.nuget\\packages\\skiasharp.views.wpf\\2.88.3\\skiasharp.views.wpf.2.88.3.nupkg.sha512",
+    "C:\\Users\\Game\\.nuget\\packages\\system.drawing.common\\4.5.1\\system.drawing.common.4.5.1.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "message": "HttpMonitorApp зависит от LiveChartsCore.SkiaSharpView.WPF (>= 2.0.0-beta.526), но версия LiveChartsCore.SkiaSharpView.WPF 2.0.0-beta.526 не найдена. Использовалась версия LiveChartsCore.SkiaSharpView.WPF 2.0.0-beta.600.",
+      "projectPath": "C:\\Users\\Game\\source\\repos\\HttpMonitorApp\\HttpMonitorApp\\HttpMonitorApp.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Game\\source\\repos\\HttpMonitorApp\\HttpMonitorApp\\HttpMonitorApp.csproj",
+      "libraryId": "LiveChartsCore.SkiaSharpView.WPF",
+      "targetGraphs": [
+        "net6.0-windows7.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "У пакета \"SkiaSharp\" 2.88.3 есть известная уязвимость https://github.com/advisories/GHSA-j7hp-h8jx-5ppr (уровень серьезности: высокий)",
+      "projectPath": "C:\\Users\\Game\\source\\repos\\HttpMonitorApp\\HttpMonitorApp\\HttpMonitorApp.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Game\\source\\repos\\HttpMonitorApp\\HttpMonitorApp\\HttpMonitorApp.csproj",
+      "libraryId": "SkiaSharp",
+      "targetGraphs": [
+        "net6.0-windows7.0"
+      ]
+    }
+  ]
+}
